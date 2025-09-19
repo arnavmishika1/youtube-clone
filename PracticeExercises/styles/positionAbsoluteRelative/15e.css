@@ -1,0 +1,30 @@
+body {
+    height: 3000px;
+}
+
+.container {
+    background-color: gray;
+    position: relative;
+    width: 290px;
+    height: 330px;
+}
+
+.picture {
+    height: 250px;
+    margin-top: 55px;
+    margin-left: 20px;
+}
+
+.offer {
+    position: absolute;
+    top: 10px;
+    right: 0;
+
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 5px 10px 5px 10px;
+}
+
